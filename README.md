@@ -26,6 +26,21 @@ Only the hardware and firmware listed above have been used for the reported test
 
 **Testing note:** A successful root-agent health check confirms that the agent is responding; it does not prove that the Vetro background service is running. Features are listed as working only when they have been observed on the stated model and firmware.
 
+
+## Exact installed Vetro build
+
+The installation record identifies **Vetro 0.7.9** (`vetrotvapp.app`) as the package installed on the test TV. The signed `vetro.wgt` recovered in the source export has SHA-256:
+
+```text
+0d0eaccfcd3f8bdd720c360f59601b2560d7c5a70bc6063034d64fabaa1d3a2d
+```
+
+Its embedded build metadata identifies source revision `e84b5bd931af8d17fc6f4c9c78f74073e5a872d2` and marks the source tree as dirty, indicating local modifications were present when it was built.
+
+See [BUILD-RECORD.md](BUILD-RECORD.md) for package details, archive checksum, and the distinction between the installed package and the later, unsuccessful `vetro-9000.wgt` install attempt.
+
+**Repository status:** The build record is committed, but the full source export and binary package have not yet been added to this GitHub repository. The record documents the verified artifacts; it is not a download link to the WGT.
+
 ## Project goals
 
 - Run Vetro on a Samsung Tizen 5.5 television.
@@ -127,7 +142,7 @@ Only test on hardware you own or are authorized to administer. Keep recovery and
 
 ## Repository contents
 
-At the time of writing, this repository contains the project documentation and license. It does **not** yet contain a complete installer, root bootstrap, service manager, or a reproducible end-to-end setup script. The commands and paths in this README describe observed development work and should not be interpreted as an automated installation procedure.
+This repository currently contains its project documentation, license, and the exact installed-build provenance record. The full Vetro source snapshot and signed `vetro.wgt` are present in the inspected export archive but have **not yet been committed here**. The project does not currently provide a complete, verified end-to-end installer.
 
 ## Roadmap
 
