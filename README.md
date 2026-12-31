@@ -63,12 +63,6 @@ The following configuration locations were inspected on the test television:
 
 These are observed paths from the development device, not a guarantee that every Tizen installation uses the same layout.
 
-### 3. Home Assistant
-
-Home Assistant is intended to remain on a separate, always-on host. The TV is a device being controlled; it should not be responsible for hosting Home Assistant or keeping the Home Assistant server alive.
-
-The intended design is for the TV-side agent to provide a local control/status interface that an external Home Assistant installation can use. Reliable reconnect behavior, TV power-state handling, and long-term availability still need further validation.
-
 ## Development status
 
 | Area | Status |
@@ -80,7 +74,6 @@ The intended design is for the TV-side agent to provide a local control/status i
 | Vetro service running independently of its UI | Intended behavior; still under test |
 | Automatic service startup after TV boot | Not yet confirmed as reliable |
 | Automatic recovery after service failure | Still in development |
-| Home Assistant communication and reconnect behavior | Intended; requires further testing |
 | Compatibility with other TVs and firmware | Not tested |
 
 A service-launch check during development reported that `vetrotvapp.svc` was not running. This is one of the issues the project is working to resolve; do not assume that installing or registering the package alone makes the service persistent.
