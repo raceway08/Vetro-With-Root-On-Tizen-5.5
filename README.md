@@ -16,7 +16,6 @@ Only the hardware and firmware listed above have been used for the reported test
 - Keep the Vetro service available independently of whether its visible app UI is open.
 - Use a TV-side root agent as a local management and health-check layer.
 - Make the TV-side service recover cleanly after application or TV restarts.
-- Allow an external, always-on Home Assistant server to communicate with the TV without making Home Assistant dependent on the TV staying awake.
 
 ## Current architecture
 
@@ -129,7 +128,6 @@ At the time of writing, this repository contains the project documentation and l
 - [ ] Implement and verify Vetro service supervision and recovery.
 - [ ] Confirm that the Vetro service stays available when the UI is closed.
 - [ ] Document safe start, stop, restart, status, and log-check procedures.
-- [ ] Validate Home Assistant communication and reconnection after TV or network restarts.
 - [ ] Test additional Samsung models and firmware revisions.
 - [ ] Add a tested recovery and rollback procedure.
 
