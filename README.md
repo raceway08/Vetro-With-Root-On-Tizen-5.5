@@ -10,6 +10,15 @@ This is a work in progress, not a plug-and-play installer. The service lifecycle
 
 Only the hardware and firmware listed above have been used for the reported testing. Results on other Samsung models, Tizen versions, or firmware revisions are unknown.
 
+## Models tested
+
+| Samsung TV model | Tizen version | Firmware tested | Test status |
+|---|---|---|---|
+| **UN50TU8000FXZA** | 5.5 | `T-NKLAKUC-2743.0` | <span class="status">Tested</span> — primary development device |
+| Other models | — | — | Not tested |
+
+The compatibility information in this table reflects hands-on testing only. A model not listed as tested should be considered **unverified**, even if it uses the same Tizen version.
+
 ## Project goals
 
 - Run Vetro on a Samsung Tizen 5.5 television.
