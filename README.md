@@ -14,10 +14,17 @@ Only the hardware and firmware listed above have been used for the reported test
 
 | Samsung TV model | Tizen version | Firmware tested | Test status |
 |---|---|---|---|
-| **UN50TU8000FXZA** | 5.5 | `T-NKLAKUC-2743.0` | <span class="status">Tested</span> — primary development device |
-| Other models | — | — | Not tested |
+| **UN50TU8000FXZA** | 5.5 | `T-NKLAKUC-2743.0` | Tested — primary development device |
+| Other models | — | — | Untested — no verified features yet |
 
-The compatibility information in this table reflects hands-on testing only. A model not listed as tested should be considered **unverified**, even if it uses the same Tizen version.
+### Working features by model
+
+| Samsung TV model | Confirmed working features | Limitations / not yet verified |
+|---|---|---|
+| **UN50TU8000FXZA** | Root access and shell-level inspection; TV-side root agent runs and is reachable over the local network; agent `/status` endpoint responds with HTTP 200 and reports process information such as PID, uptime, and hostname; Vetro package files and service/UI application IDs can be inspected. | Vetro background service is not yet confirmed to stay running independently of the UI; automatic startup after a TV reboot and automatic recovery after a service failure are not yet reliable/verified. |
+| **Other models** | None confirmed. | Not tested. Compatibility and feature support are unknown. |
+
+**Testing note:** A successful root-agent health check confirms that the agent is responding; it does not prove that the Vetro background service is running. Features are listed as working only when they have been observed on the stated model and firmware.
 
 ## Project goals
 
