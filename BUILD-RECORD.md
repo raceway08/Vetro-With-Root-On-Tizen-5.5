@@ -23,7 +23,7 @@ This record identifies the Vetro widget package that the installation log shows 
 
 The exported copy at `installed-build/vetro.wgt` is byte-for-byte identical to `source/rooting/dist/vetro.wgt` in the supplied archive. The install transcript identifies `rooting/dist/vetro.wgt` as the package installed under `vetrotvapp.app`, with a successful install result.
 
-The embedded `sourceDirty: true` marker means the build was produced from a working tree containing local changes. The source export is therefore important to preserving the exact development state associated with this package.
+The embedded `sourceDirty: true` marker means the build was produced from a working tree containing local changes. The supplied source directory is a working-tree snapshot that preserves the local changes and diagnostic backups included in the export. Because the build marker says the source was dirty and does not embed the dirty diff, this record cannot prove that every source file in the later export is byte-for-byte identical to the files used at the moment the installed WGT was built. The WGT itself is independently identified by its SHA-256 hash.
 
 ## Export archive
 
